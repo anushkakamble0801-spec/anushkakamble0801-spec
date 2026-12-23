@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Anushka Kamble" width="100%">
+  <img src="assets/banner-2.svg" alt="Anushka Kamble" width="100%">
 </p>
 
 ### 🎄 Hi, I'm Anushka
